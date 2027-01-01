@@ -1,32 +1,35 @@
-# 大载重仿生扑翼无人机设计
+# High-Payload Biomimetic Flapping-Wing UAV
 
-围绕仿生扑翼无人机的结构、扑翼驱动与飞行控制开展设计研究。本仓库用于展示项目视频和简要介绍。
+**English** | [简体中文](README_zh-CN.md)
 
-## 飞行视频
+Design and experimental research on a biomimetic flapping-wing unmanned aerial vehicle (ornithopter), focusing on airframe transmission mechanics, flexible wing aerodynamics, and flight control.
 
-![扑翼无人机飞行演示](media/flight-demo.gif)
+## Flight Demo
 
-**[查看 / 下载完整视频](media/flight-demo.mp4)** · 约 26 秒 · MP4
+![Flapping-Wing UAV Flight Demo](media/flight-demo.gif)
 
-上方动图自动循环展示完整飞行过程，无需跳转。视频记录了样机手抛放飞及后续飞行画面；高清 MP4 可通过上方链接查看或下载。
+**[▶ Watch / Download Full HD Flight Video](media/flight-demo.mp4)** · ~26 s · MP4
 
-## 项目简介
+*The animated preview above loops the complete hand-launched flight test automatically; click the link above for the full-resolution MP4 recording.*
 
-项目以提高扑翼平台的有效载荷能力为研究目标，关注以下方向：
+## Research Focus
 
-- **结构与传动**：机体布局、扑翼驱动机构与轻量化设计。
-- **翼面与气动**：柔性翼面、扑翼运动与升力特性。
-- **控制与验证**：飞行控制方案、仿真分析与试验验证。
+Aiming to improve the effective payload capacity of flapping-wing platforms across three directions:
 
-当前展示材料为飞行视频；载重、续航及优化效果等量化指标，待实测数据完善后补充。
+- **Airframe & Transmission**: Structural layout, flapping drive mechanism kinematics, and lightweight mechanical design.
+- **Wing Surface & Aerodynamics**: Flexible membrane wing geometry, flapping kinematics, and lift generation characteristics.
+- **Control & Flight Testing**: Onboard stabilization strategy, aerodynamic analysis, and outdoor prototype flight verification.
 
-## 仓库内容
+*Note: Quantitative payload, endurance, and aerodynamic benchmark metrics will be added as structured test campaigns conclude.*
+
+## Repository Layout
 
 ```text
 .
-├── README.md               # 项目介绍
+├── README.md               # Project overview (English)
+├── README_zh-CN.md         # Project overview (Simplified Chinese)
 └── media/
-    ├── cover.jpg           # 视频封面
-    ├── flight-demo.gif     # 首页自动播放动图
-    └── flight-demo.mp4     # 原始飞行视频
+    ├── cover.jpg           # Video cover frame
+    ├── flight-demo.gif     # Inline auto-playing flight animation
+    └── flight-demo.mp4     # Original flight test video
 ```
